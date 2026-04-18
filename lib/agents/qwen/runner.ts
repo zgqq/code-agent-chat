@@ -75,7 +75,7 @@ export function buildQwenCommandArgs(
     args.push("--exclude-tools", toolName);
   }
 
-  args.push(input.prompt);
+  args.push("--prompt", input.prompt);
   return args;
 }
 
